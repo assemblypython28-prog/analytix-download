@@ -140,7 +140,7 @@ p{margin:0}
 <a href="#contato" style="background: #c46b45; color: #ffffff; text-decoration: none; font-weight: 600; padding: 15px 24px; border-radius: 12px">Quero ver com os meus números</a>
 <a href="#como" style="border: 1px solid #5b534e; color: #f4f1ee; text-decoration: none; font-weight: 600; padding: 15px 24px; border-radius: 12px">Como funciona</a>
 </div>
-<p class="up" style="font-size: 14.5px; color: #aaa39d; margin-top: 18px; animation-delay: .5s">Piloto de 30 dias · Instalação no mesmo dia · Sem fidelidade</p>
+<p class="up" style="font-size: 14.5px; color: #aaa39d; margin-top: 18px; animation-delay: .5s">Instalação no mesmo dia · Sem fidelidade</p>
 </div>
 
 <div style="flex: 1 1 440px; min-width: 0; position: relative">
@@ -175,7 +175,7 @@ p{margin:0}
 </div>
 </sc-if>
 </sc-for>
-<p style="font-size: 13px; color: #aaa39d; margin-top: 12px">Exemplos com dados fictícios. No piloto, a Clara responde com os números da sua empresa.</p>
+<p style="font-size: 13px; color: #aaa39d; margin-top: 12px">Exemplos com dados fictícios. No seu computador, a Clara responde com os números da sua empresa.</p>
 </div>
 
 </div>
@@ -285,7 +285,7 @@ p{margin:0}
 <img src="clara.png" alt="Clara, a assistente do Analytix" style="width: 168px; height: 168px; border-radius: 50%; box-shadow: 0 0 0 3px #c46b45">
 <div style="flex: 1 1 420px; min-width: 0">
 <h2 style="font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1">Teste com os números da sua empresa</h2>
-<p style="color: #cfc8c2; margin-top: 12px; max-width: 34em">Instalamos no seu computador, importamos a primeira planilha juntos e a Clara já responde no mesmo dia. Você só decide depois de 30 dias.</p>
+<p style="color: #cfc8c2; margin-top: 12px; max-width: 34em">Instalamos no seu computador, importamos a primeira planilha juntos e a Clara já responde no mesmo dia.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px">
 <a href="https://wa.me/5527995795392" style="background: #a9542f; color: #ffffff; text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 12px">Chamar no WhatsApp (27) 99579-5392</a>
 <a href="https://analytix-license-server.onrender.com/assinar" style="background: #f4f1ee; color: #1d1a18; text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 12px">Assinar agora</a>
@@ -330,7 +330,7 @@ class Component extends DCLogic {
     const PAINS = [
       { chip: 'Não sei qual produto dá lucro', file: 'vendas_novembro.xlsx', q: 'Quais produtos realmente sustentam meu faturamento?', a: 'Só 5 produtos fazem 55% do seu faturamento. O arroz 5 kg sozinho responde por 18%.', tip: 'nunca deixe esses cinco faltarem. Ruptura neles custa mais que em qualquer outro item.',
         bars: [['Arroz 5 kg', 100, 'R$ 17,1 mil'], ['Feijão 1 kg', 72, 'R$ 12,3 mil'], ['Refrigerante 2 L', 61, 'R$ 10,4 mil'], ['Leite 1 L', 50, 'R$ 8,6 mil']] },
-      { chip: 'Cliente some e eu nem percebo', file: 'faturamento_erp.xlsx', q: 'Quais clientes pararam de comprar?', a: '3 clientes que compravam todo mês sumiram há mais de 60 dias. Juntos, valiam R$ 14,6 mil por mês.', tip: 'ligue hoje para a Construtora Horizonte. É o maior valor que está escapando.',
+      { chip: 'Cliente some e eu nem percebo', file: 'faturamento_erp.xlsx', q: 'Quais clientes pararam de comprar?', a: '3 clientes que compravam todo mês sumiram há mais de 60 dias. Juntos, valiam R$ 10,9 mil por mês.', tip: 'ligue hoje para a Construtora Horizonte. É o maior valor que está escapando.',
         bars: [['Construtora Horizonte', 100, 'R$ 5,2 mil/mês'], ['J. Almeida Reformas', 73, 'R$ 3,8 mil/mês'], ['M&R Engenharia', 37, 'R$ 1,9 mil/mês']] },
       { chip: 'Dinheiro parado no estoque', file: 'vendas_balcao.csv', q: 'O que está sem venda há mais de 90 dias?', a: '6 itens não vendem há mais de 90 dias. São R$ 7,3 mil empatados na prateleira.', tip: 'faça uma ação com esses itens antes da próxima compra e não reponha o que não gira.',
         bars: [['Kit embreagem', 100, 'R$ 2,4 mil'], ['Amortecedor', 79, 'R$ 1,9 mil'], ['Radiador', 67, 'R$ 1,6 mil'], ['Bomba d’água', 58, 'R$ 1,4 mil']] },
@@ -354,7 +354,7 @@ class Component extends DCLogic {
       ['Funciona sem internet?', 'As análises principais rodam no próprio computador. As respostas que usam inteligência artificial precisam de internet.'],
       ['E se a Clara não souber a resposta?', 'Ela avisa. Quando a informação não está na planilha, a Clara diz o que falta em vez de inventar um número.'],
       ['Que arquivos ele aceita?', 'Excel (xlsx e xls), CSV, JSON, PDF e SQLite.'],
-      ['Posso cancelar quando quiser?', 'Sim. A assinatura é mensal, sem fidelidade e sem taxa de implantação. O piloto de 30 dias serve justamente para você decidir com calma.']
+      ['Posso cancelar quando quiser?', 'Sim. A assinatura é mensal, sem fidelidade e sem taxa de implantação.']
     ];
     const NUMS = ['R$ 1.234','412','R$ 96','18%','R$ 5.848','688','R$ 3,5k','01/11','R$ 774','903','R$ 11,1k','−8%','R$ 2.410','96','R$ 4.696','Pix','R$ 1,3k','371','R$ 3.525','02/11','R$ 640','118','R$ 1.770','+22%','R$ 7,3k','176','R$ 3.168','03/11','R$ 210','402','R$ 1.407','60 d','R$ 980','55','R$ 2,2k','04/11','R$ 318','230','R$ 9,9k','12%','R$ 455','77','R$ 6.020','05/11','R$ 1,1k','140','R$ 802','90 d'];
     const FALL = [3, 10, 14, 21, 27, 33, 38, 45];
